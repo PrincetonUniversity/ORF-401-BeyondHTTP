@@ -8,6 +8,30 @@ A JavaScript port of the lab runs entirely in the browser and installs as an off
 <https://princetonuniversity.github.io/ORF-401-BeyondHTTP/>. It simulates the TCP registration and UDP broadcasts,
 with adjustable packet loss and a packet log. See [`web/README.md`](web/README.md).
 
+## Citing ORF 401 Beyond HTTP
+
+For a publication list, you can use this software citation.
+
+> Alain Kornhauser and Michael Bino. *ORF 401 Beyond HTTP*. Princeton University. GitHub repository, 2026. [Commit `466038a`](https://github.com/PrincetonUniversity/ORF-401-BeyondHTTP/tree/466038a85a5be61417e2b0478756dfb00402e281)
+
+For LaTeX, add this BibTeX entry to your `.bib` file.
+
+```bibtex
+@misc{orf401beyondhttp,
+  author       = {Kornhauser, Alain and Bino, Michael},
+  title        = {{ORF} 401 Beyond {HTTP}},
+  year         = {2026},
+  howpublished = {Princeton University. GitHub repository,
+                  \url{https://github.com/PrincetonUniversity/ORF-401-BeyondHTTP/tree/466038a85a5be61417e2b0478756dfb00402e281}}
+}
+```
+
+Load `\usepackage{url}` in your preamble if your template does not already
+provide `\url`, then cite the software with `\cite{orf401beyondhttp}`.
+
+If you used a different release or commit, use its year and permalink in the
+entry.
+
 ## Project Layout
 - `Lab5/` - Swing/AWT client that displays live pickup-gate and seat availability for two ride-sharing companies (CarmonCar and VandeRides). It registers itself over TCP and listens for UDP notifications.
 - `Lab5_Server/` - Server-side utilities that track subscribed listeners, play back CSV-based destination data, and broadcast periodic updates.
